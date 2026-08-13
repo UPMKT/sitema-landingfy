@@ -1,0 +1,6 @@
+{
+  "name": "Landify Leads",
+  "description": "Sistema automatizado da Landify para prospecção de clínicas e pequenas empresas em Fortaleza com disparo de propostas em 1-clique via WhatsApp.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
