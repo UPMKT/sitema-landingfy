@@ -8,13 +8,19 @@ assinatura "Clube do Carro Limpo" e cartaz de serviços do lava jato).
 
 ```
 sites/top-wash-lava-jato/
-├── index.html        # página única, tudo inline (CSS + JS)
+├── index.html        # página única e autocontida (CSS + JS + imagens embutidas em base64)
 ├── assets/
-│   ├── logo.webp      # logo redimensionado/otimizado (header, hero, footer, cartão fidelidade)
-│   ├── favicon.png     # ícone 180x180 (apple-touch-icon)
-│   └── favicon-32.png  # ícone 32x32 (aba do navegador)
+│   ├── logo.webp      # logo redimensionado/otimizado — arquivo-fonte, mantido para edições futuras
+│   ├── favicon.png     # ícone 180x180 (apple-touch-icon) — arquivo-fonte
+│   └── favicon-32.png  # ícone 32x32 (aba do navegador) — arquivo-fonte
 └── README.md
 ```
+
+O `index.html` não depende da pasta `assets/` para funcionar — logo e favicons já estão
+embutidos como `data:` URIs dentro do próprio arquivo, então **basta abrir o `index.html`
+sozinho** (duplo clique ou copiar para qualquer lugar) que tudo carrega, sem quebrar caminho
+relativo. A pasta `assets/` fica só como fonte das imagens originais, caso precise trocar o
+logo ou gerar novos tamanhos no futuro.
 
 ## Seções da página
 
