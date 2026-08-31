@@ -1,63 +1,86 @@
-# Top Wash Lava Jato — Landing Page
+# Top Wash Lava Jato — Site
 
-Site institucional estático (HTML/CSS/JS puro, sem build) para a **Top Wash Lava Jato**,
-desenvolvido a partir das artes de divulgação da marca (logo, flyer de serviços, planos de
-assinatura "Clube do Carro Limpo" e cartaz de serviços do lava jato).
+Site institucional da **Top Wash Lava Jato** (Fortaleza/CE), construído a partir das
+artes de divulgação da marca: logo, flyer de serviços, cartaz do lava jato e o
+material do "Clube do Carro Limpo".
 
-## Estrutura
+É uma página única, estática, sem framework e sem passo de build obrigatório.
+
+## Arquivos
 
 ```
 sites/top-wash-lava-jato/
-├── index.html        # página única e autocontida (CSS + JS + imagens embutidas em base64)
-├── assets/
-│   ├── logo.webp      # logo redimensionado/otimizado — arquivo-fonte, mantido para edições futuras
-│   ├── favicon.png     # ícone 180x180 (apple-touch-icon) — arquivo-fonte
-│   └── favicon-32.png  # ícone 32x32 (aba do navegador) — arquivo-fonte
+├── index.html          # ENTREGÁVEL — página final, autocontida (abre sozinha)
+├── src.template.html   # fonte editável, com marcadores {{...}}
+├── build.py            # gera o index.html a partir do template
+├── assets/             # imagens originais (fonte do base64)
+│   ├── logo.webp
+│   ├── favicon.png
+│   └── favicon-32.png
 └── README.md
 ```
 
-O `index.html` não depende da pasta `assets/` para funcionar — logo e favicons já estão
-embutidos como `data:` URIs dentro do próprio arquivo, então **basta abrir o `index.html`
-sozinho** (duplo clique ou copiar para qualquer lugar) que tudo carrega, sem quebrar caminho
-relativo. A pasta `assets/` fica só como fonte das imagens originais, caso precise trocar o
-logo ou gerar novos tamanhos no futuro.
+O `index.html` **não depende da pasta `assets/`**: o logo e os favicons já estão
+embutidos como `data:` URIs. Dá para mover o arquivo sozinho para qualquer lugar,
+abrir com duplo clique ou hospedar, que as imagens continuam aparecendo.
 
-## Seções da página
+## Como editar
 
-- **Hero** — proposta de valor, CTAs de WhatsApp e destaques rápidos.
-- **Serviços & preços avulsos** — checklist de serviços + tabela "Lavar e Aspirar" (R$35),
-  "Lava + Cera" (R$45) e "Carro Grande" (consultar).
-- **Plano Fidelidade** — cartão visual "a cada 9 lavagens, a 10ª é grátis".
-- **Clube do Carro Limpo** — 3 planos de assinatura mensal (Básico R$99, Premium R$139,
-  VIP R$179), com o plano Premium destacado como "mais escolhido".
-- **Lava Jato — detalhes** — os 6 serviços do cartaz (cera de carnaúba, higienização
-  interna, higienização de estofados, lavagem completa, polimento de faróis e polimento
-  cristalizado).
-- **Localização** — Loja 01 (Rua Idelfonso Albano, 2185 — em frente à academia Top Up) e
-  Loja 02 (Rua Maestro Lisboa, 800), horário de funcionamento e links para o Google Maps.
-- **Rodapé + botão flutuante de WhatsApp**.
-
-## Configuração
-
-- **WhatsApp**: todos os CTAs apontam para `https://wa.me/5585986912562` com mensagens
-  pré-preenchidas por seção. Para trocar o número, faça um find & replace de
-  `5585986912562` no `index.html`.
-- **Instagram**: o ícone no rodapé está com `href="#"` — atualize para o perfil real
-  assim que estiver definido.
-- **Fontes**: Google Fonts (`Archivo Black` para títulos, `Poppins` para o restante),
-  carregadas via CDN — nenhuma dependência de build.
-
-## Como visualizar localmente
-
-Não há passo de build; basta servir a pasta estaticamente, por exemplo:
+Edite o `src.template.html` e rode o build para regerar o `index.html`:
 
 ```bash
 cd sites/top-wash-lava-jato
-python3 -m http.server 8080
-# abra http://localhost:8080
+python3 build.py
 ```
 
-## Deploy
+Editar o `index.html` direto também funciona, mas ele contém as imagens em base64
+(arquivo grande) — por isso o template existe.
 
-Por ser 100% estático, pode ser publicado em qualquer host de arquivos estáticos
-(Vercel, Netlify, GitHub Pages, Cloudflare Pages etc.) apontando para esta pasta.
+### Trocar o número do WhatsApp
+
+Altere a constante `PHONE` no topo do `build.py` e rode o build de novo. Todos os
+CTAs são gerados a partir dela, cada um com a sua própria mensagem pré-preenchida
+(serviço avulso, plano assinado, unidade, dúvida etc.).
+
+### Instagram
+
+O ícone do rodapé aponta para `https://www.instagram.com/`. Troque pelo perfil real
+no `src.template.html` quando estiver definido.
+
+## Decisões de conteúdo
+
+- **Todos os CTAs abrem a conversa no WhatsApp** (`wa.me`) com a mensagem já escrita.
+  A Top Wash **não trabalha com agendamento**, então o site não promete marcar horário:
+  os botões falam em "chamar", "pedir" e "consultar", e a FAQ explica que o atendimento
+  é por ordem de chegada.
+- Preços, serviços, planos, endereços e horário vieram das artes da marca.
+
+## Seções
+
+Hero · Serviços e preços (R$ 35 / R$ 45 / carro grande sob consulta) · Plano Fidelidade
+(9 lavagens + 1 grátis) · Clube do Carro Limpo (R$ 99 / R$ 139 / R$ 179 por mês) ·
+O que fazemos (6 serviços) · Unidades e horário · Dúvidas frequentes · CTA final · Rodapé.
+
+## Mobile
+
+O celular é o cenário principal de uso e foi tratado como tal:
+
+- Barra fixa no rodapé com o preço de entrada e o botão do WhatsApp sempre à mão
+  (o botão flutuante some no mobile para não duplicar).
+- Menu em tela cheia, que fecha ao navegar, no botão de fechar e com `Esc`.
+- Cards de preço e de serviço em layout horizontal, bem mais baixos que no desktop.
+- Respeito às áreas seguras do iPhone (`env(safe-area-inset-*)`), alvos de toque
+  com no mínimo 44px e zero rolagem horizontal.
+
+Verificado em 320, 360, 390, 430, 768 e 1440px de largura.
+
+## Publicar
+
+Por ser estático, basta subir a pasta (ou só o `index.html`) em qualquer host:
+Vercel, Netlify, GitHub Pages, Cloudflare Pages, hospedagem comum etc.
+
+Para ver localmente:
+
+```bash
+python3 -m http.server 8080   # http://localhost:8080
+```

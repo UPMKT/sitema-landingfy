@@ -1,0 +1,1779 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Top Wash Lava Jato | Lavagem e Estética Automotiva em Fortaleza</title>
+<meta name="description" content="Top Wash Lava Jato em Fortaleza: lavagem completa, aspiração, cera de carnaúba, polimento, higienização e estética automotiva. Lavagem a partir de R$ 35 e Clube do Carro Limpo a partir de R$ 99/mês. Fale direto no WhatsApp." />
+<meta name="theme-color" content="#08080A" />
+<meta name="format-detection" content="telephone=no" />
+
+<link rel="icon" type="image/png" sizes="32x32" href="{{FAV32}}" />
+<link rel="icon" type="image/png" sizes="180x180" href="{{FAV180}}" />
+<link rel="apple-touch-icon" href="{{FAV180}}" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Top Wash Lava Jato" />
+<meta property="og:title" content="Top Wash Lava Jato | Lavagem e Estética Automotiva" />
+<meta property="og:description" content="Seu carro merece esse cuidado. Lavagem completa, cera de carnaúba e polimento em Fortaleza. Fale direto no WhatsApp." />
+<meta property="og:image" content="{{LOGO}}" />
+<meta property="og:locale" content="pt_BR" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoWash",
+  "name": "Top Wash Lava Jato",
+  "description": "Lavagem completa, aspiração, cera de carnaúba, polimento, higienização e estética automotiva em Fortaleza.",
+  "telephone": "+5585986912562",
+  "priceRange": "R$ 35 - R$ 179",
+  "areaServed": "Fortaleza, CE",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "07:00",
+    "closes": "17:00"
+  }],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Idelfonso Albano, 2185",
+    "addressLocality": "Fortaleza",
+    "addressRegion": "CE",
+    "addressCountry": "BR"
+  },
+  "department": [
+    { "@type": "AutoWash", "name": "Top Wash — Loja 01", "telephone": "+5585986912562",
+      "address": { "@type": "PostalAddress", "streetAddress": "Rua Idelfonso Albano, 2185", "addressLocality": "Fortaleza", "addressRegion": "CE", "addressCountry": "BR" } },
+    { "@type": "AutoWash", "name": "Top Wash — Loja 02", "telephone": "+5585986912562",
+      "address": { "@type": "PostalAddress", "streetAddress": "Rua Maestro Lisboa, 800", "addressLocality": "Fortaleza", "addressRegion": "CE", "addressCountry": "BR" } }
+  ],
+  "makesOffer": [
+    { "@type": "Offer", "name": "Lavar e Aspirar", "price": "35", "priceCurrency": "BRL" },
+    { "@type": "Offer", "name": "Lava + Cera de Carnaúba", "price": "45", "priceCurrency": "BRL" },
+    { "@type": "Offer", "name": "Clube do Carro Limpo — Básico", "price": "99", "priceCurrency": "BRL" },
+    { "@type": "Offer", "name": "Clube do Carro Limpo — Premium", "price": "139", "priceCurrency": "BRL" },
+    { "@type": "Offer", "name": "Clube do Carro Limpo — VIP", "price": "179", "priceCurrency": "BRL" }
+  ]
+}
+</script>
+
+<style>
+/* ============================================================
+   TOKENS
+============================================================ */
+:root{
+  --ink:        #08080a;
+  --surface:    #101014;
+  --surface-2:  #16161c;
+  --surface-3:  #1d1d24;
+
+  --gold:       #f5c518;
+  --gold-hi:    #ffe27a;
+  --gold-lo:    #b98f00;
+
+  --text:       #f7f7f5;
+  --muted:      #a0a0aa;
+  --muted-2:    #74747e;
+
+  --line:       rgba(255,255,255,.08);
+  --line-2:     rgba(255,255,255,.14);
+  --line-gold:  rgba(245,197,24,.30);
+
+  --wa:         #25d366;
+
+  --bronze:     #cd7f32;
+  --silver:     #c9ccd1;
+
+  --r-sm: 12px;
+  --r:    16px;
+  --r-lg: 22px;
+
+  --shell:  1160px;
+  --pad:    clamp(1.15rem, 5vw, 2.5rem);
+  --sect:   clamp(3.5rem, 9vw, 6.5rem);
+
+  --ease: cubic-bezier(.22,.61,.36,1);
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+
+html{
+  scroll-behavior:smooth;
+  /* header sticky + folga para o link âncora não colar no topo */
+  scroll-padding-top: 84px;
+  -webkit-text-size-adjust:100%;
+}
+
+body{
+  margin:0;
+  background:var(--ink);
+  color:var(--text);
+  font-family:'Poppins',system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+
+/* height:auto é essencial: sem ele o atributo height do HTML distorce a imagem
+   quando a largura é definida em % pelo CSS */
+img{ max-width:100%; height:auto; display:block; }
+a{ color:inherit; text-decoration:none; }
+ul,ol{ margin:0; padding:0; list-style:none; }
+h1,h2,h3,h4{ margin:0; line-height:1.15; }
+p{ margin:0; }
+button{ font:inherit; }
+
+:focus-visible{
+  outline:2px solid var(--gold);
+  outline-offset:3px;
+  border-radius:6px;
+}
+
+.display{
+  font-family:'Archivo Black','Poppins',sans-serif;
+  text-transform:uppercase;
+  letter-spacing:-.005em;
+  font-weight:400;
+}
+
+.gold{
+  background:linear-gradient(178deg,var(--gold-hi),var(--gold) 55%,var(--gold-lo));
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.shell{
+  width:100%;
+  max-width:var(--shell);
+  margin-inline:auto;
+  padding-inline:var(--pad);
+}
+
+.section{ padding-block:var(--sect); position:relative; }
+
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:.5rem;
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--gold);
+  background:rgba(245,197,24,.07);
+  border:1px solid var(--line-gold);
+  padding:.45rem .85rem;
+  border-radius:999px;
+  line-height:1.3;
+}
+.eyebrow svg{ width:13px; height:13px; flex:none; }
+
+.sec-head{ max-width:660px; }
+.sec-head.center{ margin-inline:auto; text-align:center; }
+.sec-head h2{
+  font-size:clamp(1.75rem,5.2vw,2.75rem);
+  margin-top:1rem;
+}
+.sec-head .sub{
+  color:var(--muted);
+  margin-top:.9rem;
+  font-size:clamp(.94rem,2.6vw,1.03rem);
+  max-width:56ch;
+}
+.sec-head.center .sub{ margin-inline:auto; }
+
+/* ============================================================
+   BOTÕES
+============================================================ */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.6rem;
+  font-weight:700;
+  font-size:.95rem;
+  line-height:1.2;
+  padding:1rem 1.6rem;
+  min-height:52px;
+  border:none;
+  border-radius:var(--r-sm);
+  cursor:pointer;
+  text-align:center;
+  transition:transform .2s var(--ease), box-shadow .2s var(--ease), background .2s var(--ease), border-color .2s var(--ease), color .2s var(--ease);
+  -webkit-tap-highlight-color:transparent;
+}
+.btn svg{ width:19px; height:19px; flex:none; }
+
+.btn-wa{
+  background:linear-gradient(135deg,var(--gold-hi),var(--gold) 62%);
+  color:#15120a;
+  box-shadow:0 10px 26px -12px rgba(245,197,24,.75);
+}
+.btn-wa:hover{ transform:translateY(-2px); box-shadow:0 16px 32px -12px rgba(245,197,24,.9); }
+.btn-wa:active{ transform:translateY(0); }
+
+.btn-green{
+  background:var(--wa);
+  color:#07210f;
+  box-shadow:0 10px 26px -12px rgba(37,211,102,.8);
+}
+.btn-green:hover{ transform:translateY(-2px); }
+
+.btn-ghost{
+  background:rgba(255,255,255,.03);
+  color:var(--text);
+  border:1.5px solid var(--line-2);
+}
+.btn-ghost:hover{ border-color:var(--gold); color:var(--gold); background:rgba(245,197,24,.05); }
+
+.btn-block{ width:100%; }
+.btn-sm{ padding:.7rem 1.15rem; min-height:44px; font-size:.85rem; }
+
+/* ============================================================
+   HEADER
+============================================================ */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:80;
+  background:rgba(8,8,10,.86);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  min-height:68px;
+}
+.brand{ display:flex; align-items:center; gap:.6rem; flex:none; }
+.brand img{
+  width:42px; height:42px; border-radius:50%;
+  border:1.5px solid var(--line-gold);
+}
+.brand-name{ line-height:1.05; }
+.brand-name b{
+  display:block;
+  font-family:'Archivo Black',sans-serif;
+  font-weight:400;
+  font-size:1rem;
+  letter-spacing:.01em;
+}
+.brand-name span{
+  display:block;
+  font-size:.6rem;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--gold);
+  font-weight:600;
+  margin-top:1px;
+}
+
+.nav-links{ display:flex; align-items:center; gap:1.9rem; }
+.nav-links a{
+  font-size:.88rem;
+  font-weight:600;
+  color:var(--muted);
+  position:relative;
+  padding-block:.4rem;
+  transition:color .18s var(--ease);
+}
+.nav-links a::after{
+  content:"";
+  position:absolute; left:0; right:0; bottom:0;
+  height:2px; border-radius:2px;
+  background:var(--gold);
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform .22s var(--ease);
+}
+.nav-links a:hover{ color:var(--text); }
+.nav-links a:hover::after{ transform:scaleX(1); }
+
+.nav-right{ display:flex; align-items:center; gap:.6rem; flex:none; }
+
+.burger{
+  display:none;
+  width:46px; height:46px;
+  align-items:center; justify-content:center;
+  border-radius:12px;
+  border:1px solid var(--line-2);
+  background:rgba(255,255,255,.03);
+  color:var(--text);
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.burger svg{ width:22px; height:22px; }
+
+/* Drawer mobile em tela cheia */
+.drawer{
+  position:fixed;
+  inset:0;
+  z-index:95;
+  background:var(--ink);
+  display:flex;
+  flex-direction:column;
+  padding:calc(env(safe-area-inset-top) + 1rem) var(--pad) calc(env(safe-area-inset-bottom) + 1.5rem);
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(-8px);
+  transition:opacity .24s var(--ease), transform .24s var(--ease), visibility .24s;
+  overflow-y:auto;
+}
+.drawer.open{ opacity:1; visibility:visible; transform:none; }
+.drawer-top{
+  display:flex; align-items:center; justify-content:space-between;
+  min-height:56px; margin-bottom:1.5rem;
+}
+.drawer-close{
+  width:46px; height:46px;
+  display:flex; align-items:center; justify-content:center;
+  border-radius:12px;
+  border:1px solid var(--line-2);
+  background:rgba(255,255,255,.03);
+  color:var(--text);
+  cursor:pointer;
+}
+.drawer-close svg{ width:22px; height:22px; }
+.drawer-links{ display:flex; flex-direction:column; }
+.drawer-links a{
+  font-size:1.35rem;
+  font-weight:700;
+  padding:1.05rem 0;
+  border-bottom:1px solid var(--line);
+  display:flex; align-items:center; justify-content:space-between;
+}
+.drawer-links a span.i{ color:var(--gold); font-size:1.1rem; }
+.drawer-cta{ margin-top:auto; padding-top:2rem; }
+.drawer-meta{
+  margin-top:1.1rem;
+  color:var(--muted);
+  font-size:.82rem;
+  text-align:center;
+  line-height:1.7;
+}
+
+/* ============================================================
+   HERO
+============================================================ */
+.hero{
+  position:relative;
+  overflow:hidden;
+  padding-block:clamp(2.5rem,7vw,5.5rem) clamp(3rem,7vw,5rem);
+  background:
+    radial-gradient(1000px 500px at 82% -8%, rgba(245,197,24,.15), transparent 62%),
+    radial-gradient(760px 420px at -5% 105%, rgba(245,197,24,.07), transparent 60%),
+    var(--ink);
+}
+.hero::before{
+  content:"";
+  position:absolute; inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.032) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.032) 1px, transparent 1px);
+  background-size:44px 44px;
+  -webkit-mask-image:radial-gradient(680px 520px at 72% 25%, #000 5%, transparent 72%);
+  mask-image:radial-gradient(680px 520px at 72% 25%, #000 5%, transparent 72%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:clamp(2rem,5vw,3.5rem);
+  align-items:center;
+}
+.hero h1{
+  font-size:clamp(2.1rem,6.2vw,3.6rem);
+  margin-top:1.15rem;
+  letter-spacing:-.01em;
+}
+.hero .lead{
+  color:var(--muted);
+  margin-top:1.15rem;
+  font-size:clamp(.97rem,2.8vw,1.08rem);
+  max-width:46ch;
+}
+.hero-cta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.85rem;
+  margin-top:1.9rem;
+}
+.hero-note{
+  display:flex; align-items:center; gap:.5rem;
+  margin-top:1.05rem;
+  color:var(--muted-2);
+  font-size:.8rem;
+}
+.hero-note svg{ width:15px; height:15px; color:var(--wa); flex:none; }
+
+.hero-stats{
+  display:flex;
+  flex-wrap:wrap;
+  gap:clamp(1.2rem,4vw,2.6rem);
+  margin-top:2.4rem;
+  padding-top:1.8rem;
+  border-top:1px solid var(--line);
+}
+.hero-stats b{
+  display:block;
+  font-family:'Archivo Black',sans-serif;
+  font-weight:400;
+  font-size:1.5rem;
+  color:var(--gold);
+  line-height:1.1;
+}
+.hero-stats span{
+  display:block;
+  font-size:.72rem;
+  color:var(--muted-2);
+  text-transform:uppercase;
+  letter-spacing:.09em;
+  margin-top:.3rem;
+}
+
+.hero-art{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:1.5rem;
+}
+.hero-disc{
+  position:relative;
+  width:min(330px,72vw);
+  aspect-ratio:1;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:radial-gradient(circle at 34% 26%, #1e1e24, var(--ink) 72%);
+  box-shadow:
+    inset 0 0 0 2px rgba(245,197,24,.45),
+    0 0 0 1px rgba(245,197,24,.14),
+    0 30px 60px -26px rgba(245,197,24,.42);
+}
+.hero-disc img{ width:78%; border-radius:50%; }
+/* anel tracejado ancorado ao disco, para permanecer sempre circular */
+.hero-disc::after{
+  content:"";
+  position:absolute;
+  inset:-18px;
+  border-radius:50%;
+  border:2px dashed rgba(245,197,24,.28);
+  animation:spin 30s linear infinite;
+  pointer-events:none;
+}
+@keyframes spin{ to{ transform:rotate(360deg); } }
+
+.chip{
+  position:absolute;
+  display:flex; align-items:center; gap:.5rem;
+  background:rgba(22,22,28,.94);
+  border:1px solid var(--line-2);
+  border-radius:12px;
+  padding:.62rem .85rem;
+  font-size:.76rem;
+  font-weight:700;
+  white-space:nowrap;
+  box-shadow:0 18px 34px -20px rgba(0,0,0,.9);
+  backdrop-filter:blur(6px);
+}
+.chip svg{ width:16px; height:16px; color:var(--gold); flex:none; }
+.chip-a{ top:8%; left:-2%; }
+.chip-b{ bottom:8%; right:-2%; }
+
+/* ============================================================
+   MARQUEE
+============================================================ */
+.marquee{
+  background:linear-gradient(90deg,var(--gold-lo),var(--gold) 45%,var(--gold-hi) 60%,var(--gold-lo));
+  color:#13100a;
+  padding-block:.7rem;
+  overflow:hidden;
+  white-space:nowrap;
+}
+.marquee-track{
+  display:inline-flex;
+  gap:2.2rem;
+  padding-right:2.2rem;
+  animation:slide 26s linear infinite;
+  will-change:transform;
+}
+.marquee-track i{
+  font-style:normal;
+  font-weight:800;
+  font-size:.76rem;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  display:inline-flex;
+  align-items:center;
+  gap:.5rem;
+}
+@keyframes slide{ from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+/* ============================================================
+   PREÇOS
+============================================================ */
+.price-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.1rem;
+  margin-top:2.6rem;
+}
+.price-card{
+  position:relative;
+  background:linear-gradient(180deg,var(--surface-2),var(--surface));
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  padding:1.75rem 1.5rem 1.5rem;
+  display:flex;
+  flex-direction:column;
+  transition:border-color .2s var(--ease), transform .2s var(--ease);
+}
+.price-card:hover{ border-color:var(--line-gold); transform:translateY(-3px); }
+.price-card.hot{
+  border-color:var(--line-gold);
+  background:linear-gradient(180deg,rgba(245,197,24,.09),var(--surface) 42%);
+  box-shadow:0 24px 50px -30px rgba(245,197,24,.6);
+}
+.price-flag{
+  position:absolute;
+  top:-11px; left:1.5rem;
+  background:linear-gradient(135deg,var(--gold-hi),var(--gold));
+  color:#15120a;
+  font-size:.62rem;
+  font-weight:800;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  padding:.32rem .7rem;
+  border-radius:999px;
+}
+.price-icon{
+  width:46px; height:46px;
+  border-radius:13px;
+  display:grid; place-items:center;
+  background:rgba(245,197,24,.1);
+  color:var(--gold);
+  margin-bottom:1.05rem;
+}
+.price-icon svg{ width:23px; height:23px; }
+.price-card h3{ font-size:1.12rem; font-weight:700; }
+.price-card .desc{
+  color:var(--muted);
+  font-size:.87rem;
+  margin-top:.5rem;
+  min-height:2.7em;
+}
+.price-value{
+  display:flex;
+  align-items:baseline;
+  gap:.35rem;
+  margin:1.3rem 0 .3rem;
+}
+.price-value .cur{ font-size:.9rem; font-weight:700; color:var(--gold); }
+.price-value .num{
+  font-family:'Archivo Black',sans-serif;
+  font-weight:400;
+  font-size:2.5rem;
+  color:var(--gold);
+  line-height:1;
+}
+.price-value .num.sm{ font-size:1.45rem; }
+.price-card .unit{
+  color:var(--muted-2);
+  font-size:.75rem;
+  text-transform:uppercase;
+  letter-spacing:.07em;
+}
+.price-card .btn{ margin-top:1.5rem; }
+
+/* lista de serviços */
+.svc-list{
+  margin-top:2.6rem;
+  padding:1.6rem;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+}
+.svc-list h3{
+  font-size:.76rem;
+  text-transform:uppercase;
+  letter-spacing:.14em;
+  color:var(--gold);
+  font-weight:700;
+  margin-bottom:1.25rem;
+}
+.svc-items{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:.7rem;
+}
+.svc-item{
+  display:flex;
+  align-items:center;
+  gap:.65rem;
+  padding:.85rem .95rem;
+  background:rgba(255,255,255,.025);
+  border:1px solid var(--line);
+  border-radius:var(--r-sm);
+  font-size:.86rem;
+  font-weight:600;
+}
+.svc-item svg{ width:17px; height:17px; color:var(--gold); flex:none; }
+
+/* ============================================================
+   FIDELIDADE
+============================================================ */
+.fidelity{
+  background:
+    radial-gradient(900px 400px at 12% 0%, rgba(245,197,24,.11), transparent 62%),
+    var(--surface);
+  border-block:1px solid var(--line);
+}
+.fidelity-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:clamp(2rem,5vw,3.5rem);
+  align-items:center;
+}
+.stamp-card{
+  background:linear-gradient(160deg,var(--surface-3),var(--surface-2));
+  border:1px solid var(--line-gold);
+  border-radius:var(--r-lg);
+  padding:clamp(1.4rem,4vw,2rem);
+  box-shadow:0 30px 60px -34px rgba(245,197,24,.55);
+}
+.stamp-head{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:1rem; margin-bottom:1.4rem;
+}
+.stamp-brand{ display:flex; align-items:center; gap:.55rem; }
+.stamp-brand img{ width:30px; height:30px; border-radius:50%; }
+.stamp-brand b{
+  font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; font-weight:700;
+}
+.stamp-tag{
+  font-size:.62rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase;
+  color:var(--gold); border:1px solid var(--line-gold);
+  padding:.3rem .6rem; border-radius:999px; white-space:nowrap;
+}
+.stamps{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:.6rem;
+}
+.stamp{
+  aspect-ratio:1;
+  border-radius:50%;
+  display:grid; place-items:center;
+  border:1.5px solid rgba(245,197,24,.45);
+  background:rgba(245,197,24,.07);
+  color:var(--gold);
+  font-size:.8rem; font-weight:700;
+}
+.stamp.free{
+  background:linear-gradient(140deg,var(--gold-hi),var(--gold));
+  border-color:transparent;
+  color:#15120a;
+  font-size:.6rem;
+  line-height:1.12;
+  text-align:center;
+  text-transform:uppercase;
+  letter-spacing:.02em;
+  box-shadow:0 10px 22px -10px rgba(245,197,24,.85);
+}
+.stamp-foot{
+  margin-top:1.3rem;
+  padding-top:1.1rem;
+  border-top:1px dashed rgba(245,197,24,.28);
+  color:var(--muted);
+  font-size:.8rem;
+  text-align:center;
+}
+
+/* ============================================================
+   PLANOS
+============================================================ */
+.plans{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.2rem;
+  margin-top:2.8rem;
+  align-items:stretch;
+}
+.plan{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  background:linear-gradient(180deg,var(--surface-2),var(--surface));
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  padding:1.9rem 1.6rem 1.6rem;
+  transition:transform .2s var(--ease), border-color .2s var(--ease);
+}
+.plan:hover{ transform:translateY(-4px); border-color:var(--line-gold); }
+.plan.hot{
+  border-color:rgba(245,197,24,.6);
+  background:linear-gradient(180deg,rgba(245,197,24,.10),var(--surface) 40%);
+  box-shadow:0 30px 60px -34px rgba(245,197,24,.65);
+}
+.plan-flag{
+  position:absolute;
+  top:-11px; left:50%; transform:translateX(-50%);
+  background:linear-gradient(135deg,var(--gold-hi),var(--gold));
+  color:#15120a;
+  font-size:.62rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase;
+  padding:.34rem .8rem; border-radius:999px; white-space:nowrap;
+}
+.plan-head{ display:flex; align-items:center; gap:.75rem; }
+.medal{
+  width:42px; height:42px; border-radius:50%;
+  display:grid; place-items:center;
+  font-family:'Archivo Black',sans-serif; font-weight:400; font-size:1rem;
+  color:#191305; flex:none;
+}
+.m-bronze{ background:linear-gradient(140deg,#e6b183,var(--bronze)); }
+.m-silver{ background:linear-gradient(140deg,#f0f2f4,var(--silver)); }
+.m-gold{   background:linear-gradient(140deg,var(--gold-hi),var(--gold)); }
+.plan-head h3{ font-size:1.2rem; font-weight:700; }
+.plan-head .kicker{
+  display:block; font-size:.66rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--muted-2); font-weight:600; margin-bottom:.15rem;
+}
+.plan-price{ display:flex; align-items:baseline; gap:.3rem; margin-top:1.35rem; }
+.plan-price .cur{ font-size:.95rem; font-weight:700; color:var(--muted); }
+.plan-price .num{
+  font-family:'Archivo Black',sans-serif; font-weight:400;
+  font-size:2.4rem; line-height:1;
+}
+.plan.hot .plan-price .num{ color:var(--gold); }
+.plan-price .per{ color:var(--muted-2); font-size:.85rem; font-weight:600; }
+.plan-desc{ color:var(--muted); font-size:.86rem; margin-top:.75rem; }
+.plan-feats{
+  display:grid; gap:.7rem;
+  margin:1.5rem 0 1.75rem;
+  padding-top:1.4rem;
+  border-top:1px solid var(--line);
+}
+.plan-feats li{ display:flex; gap:.6rem; align-items:flex-start; font-size:.88rem; }
+.plan-feats svg{ width:17px; height:17px; color:var(--gold); flex:none; margin-top:.18rem; }
+.plan .btn{ margin-top:auto; }
+
+.includes{
+  margin-top:2.4rem;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:.9rem;
+}
+.include{
+  display:flex; align-items:center; gap:.8rem;
+  padding:1.1rem 1.15rem;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r);
+}
+.include .ic{
+  width:40px; height:40px; border-radius:11px; flex:none;
+  display:grid; place-items:center;
+  background:rgba(245,197,24,.1); color:var(--gold);
+}
+.include .ic svg{ width:20px; height:20px; }
+.include span{ font-size:.83rem; font-weight:600; line-height:1.35; }
+
+/* ============================================================
+   SERVIÇOS DETALHADOS
+============================================================ */
+.detail{ background:var(--surface); border-block:1px solid var(--line); }
+.feat-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1.15rem;
+  margin-top:2.8rem;
+}
+.feat{
+  background:linear-gradient(180deg,var(--surface-2),rgba(22,22,28,.5));
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  padding:1.7rem 1.55rem;
+  transition:border-color .2s var(--ease), transform .2s var(--ease);
+}
+.feat:hover{ border-color:var(--line-gold); transform:translateY(-3px); }
+.feat .ic{
+  width:52px; height:52px; border-radius:14px;
+  display:grid; place-items:center;
+  background:linear-gradient(140deg,rgba(245,197,24,.2),rgba(245,197,24,.04));
+  border:1px solid var(--line-gold);
+  color:var(--gold);
+  margin-bottom:1.15rem;
+}
+.feat .ic svg{ width:25px; height:25px; }
+.feat h3{ font-size:1.03rem; font-weight:700; }
+.feat p{ color:var(--muted); font-size:.87rem; margin-top:.6rem; }
+
+/* ============================================================
+   UNIDADES
+============================================================ */
+.loc-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:1.15rem;
+  margin-top:2.6rem;
+}
+.loc{
+  background:linear-gradient(180deg,var(--surface-2),var(--surface));
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  padding:1.75rem 1.6rem;
+  display:flex;
+  flex-direction:column;
+}
+.loc-head{ display:flex; align-items:center; gap:.8rem; }
+.loc-head .ic{
+  width:44px; height:44px; border-radius:12px; flex:none;
+  display:grid; place-items:center;
+  background:rgba(245,197,24,.11); color:var(--gold);
+}
+.loc-head .ic svg{ width:22px; height:22px; }
+.loc-head h3{ font-size:1.08rem; font-weight:700; }
+.loc-head .tag{
+  display:block; font-size:.65rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--muted-2); font-weight:600;
+}
+.loc .addr{ margin-top:1.15rem; font-size:.95rem; font-weight:600; }
+.loc .ref{ margin-top:.35rem; color:var(--gold); font-size:.82rem; font-weight:600; }
+.loc-actions{ display:flex; gap:.7rem; margin-top:1.5rem; flex-wrap:wrap; }
+.loc-actions .btn{ flex:1 1 auto; }
+
+.hours{
+  margin-top:1.15rem;
+  display:flex; align-items:center; justify-content:space-between;
+  flex-wrap:wrap; gap:1.2rem;
+  padding:1.4rem 1.6rem;
+  background:linear-gradient(120deg,rgba(245,197,24,.12),rgba(245,197,24,.02));
+  border:1px solid var(--line-gold);
+  border-radius:var(--r-lg);
+}
+.hours-l{ display:flex; align-items:center; gap:.9rem; }
+.hours-l .ic{
+  width:44px; height:44px; border-radius:12px; flex:none;
+  display:grid; place-items:center;
+  background:rgba(245,197,24,.16); color:var(--gold);
+}
+.hours-l .ic svg{ width:22px; height:22px; }
+.hours-l b{ display:block; font-size:1rem; }
+.hours-l span{ display:block; color:var(--muted); font-size:.87rem; }
+
+/* ============================================================
+   FAQ
+============================================================ */
+.faq{ margin-top:2.6rem; display:grid; gap:.75rem; max-width:820px; }
+.faq details{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r);
+  overflow:hidden;
+  transition:border-color .2s var(--ease);
+}
+.faq details[open]{ border-color:var(--line-gold); }
+.faq summary{
+  display:flex; align-items:center; justify-content:space-between; gap:1rem;
+  padding:1.15rem 1.35rem;
+  font-weight:600;
+  font-size:.95rem;
+  cursor:pointer;
+  list-style:none;
+  -webkit-tap-highlight-color:transparent;
+}
+.faq summary::-webkit-details-marker{ display:none; }
+.faq summary .pm{
+  width:26px; height:26px; border-radius:50%; flex:none;
+  display:grid; place-items:center;
+  border:1px solid var(--line-gold);
+  color:var(--gold);
+  font-size:1.1rem; line-height:1;
+  transition:transform .22s var(--ease);
+}
+.faq details[open] summary .pm{ transform:rotate(45deg); }
+.faq .ans{
+  padding:0 1.35rem 1.3rem;
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+/* ============================================================
+   CTA FINAL
+============================================================ */
+.cta-band{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(135deg,#1a1406,var(--ink) 62%);
+  border:1px solid var(--line-gold);
+  border-radius:var(--r-lg);
+  padding:clamp(2rem,6vw,3.2rem);
+  display:flex; align-items:center; justify-content:space-between;
+  gap:2rem; flex-wrap:wrap;
+  box-shadow:0 30px 70px -40px rgba(245,197,24,.6);
+}
+.cta-band::after{
+  content:"";
+  position:absolute;
+  width:340px; height:340px; border-radius:50%;
+  background:radial-gradient(circle,rgba(245,197,24,.18),transparent 68%);
+  top:-140px; right:-90px;
+  pointer-events:none;
+}
+.cta-band h2{ font-size:clamp(1.45rem,4.4vw,2.15rem); max-width:20ch; position:relative; }
+.cta-band p{ color:var(--muted); margin-top:.75rem; max-width:42ch; position:relative; font-size:.95rem; }
+.cta-band .btn{ position:relative; }
+
+/* ============================================================
+   FOOTER
+============================================================ */
+.site-footer{
+  background:var(--surface);
+  border-top:1px solid var(--line);
+  padding-block:3.2rem 1.8rem;
+}
+.foot-grid{
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1.2fr;
+  gap:2.6rem;
+}
+.foot-brand{ display:flex; align-items:center; gap:.7rem; }
+.foot-brand img{ width:46px; height:46px; border-radius:50%; border:1.5px solid var(--line-gold); }
+.foot-brand b{ font-family:'Archivo Black',sans-serif; font-weight:400; font-size:1.08rem; }
+.foot-desc{ color:var(--muted); font-size:.88rem; margin-top:1rem; max-width:34ch; }
+.socials{ display:flex; gap:.6rem; margin-top:1.4rem; }
+.socials a{
+  width:42px; height:42px; border-radius:12px;
+  display:grid; place-items:center;
+  border:1px solid var(--line-2);
+  color:var(--muted);
+  transition:color .18s var(--ease), border-color .18s var(--ease);
+}
+.socials a:hover{ color:var(--gold); border-color:var(--gold); }
+.socials svg{ width:19px; height:19px; }
+.foot-col h4{
+  font-size:.72rem; text-transform:uppercase; letter-spacing:.14em;
+  color:var(--gold); font-weight:700; margin-bottom:1.1rem;
+}
+.foot-col ul{ display:grid; gap:.75rem; }
+.foot-col li, .foot-col a{ color:var(--muted); font-size:.88rem; }
+.foot-col a:hover{ color:var(--gold); }
+.foot-bottom{
+  margin-top:2.6rem; padding-top:1.6rem;
+  border-top:1px solid var(--line);
+  display:flex; justify-content:space-between; align-items:center;
+  flex-wrap:wrap; gap:.7rem;
+  color:var(--muted-2); font-size:.78rem;
+}
+
+/* ============================================================
+   WHATSAPP FLUTUANTE + BARRA MOBILE
+============================================================ */
+.wa-float{
+  position:fixed;
+  right:1.3rem;
+  bottom:1.3rem;
+  z-index:70;
+  width:60px; height:60px;
+  border-radius:50%;
+  background:var(--wa);
+  display:grid; place-items:center;
+  color:#07210f;
+  box-shadow:0 14px 32px -10px rgba(37,211,102,.75);
+  transition:transform .2s var(--ease);
+}
+.wa-float:hover{ transform:scale(1.06); }
+.wa-float svg{ width:31px; height:31px; }
+.wa-float::before{
+  content:"";
+  position:absolute; inset:0;
+  border-radius:50%;
+  border:2px solid var(--wa);
+  animation:ping 2.6s var(--ease) infinite;
+}
+@keyframes ping{
+  0%{ transform:scale(1); opacity:.75; }
+  70%{ transform:scale(1.45); opacity:0; }
+  100%{ transform:scale(1.45); opacity:0; }
+}
+
+.mobile-bar{
+  display:none;
+  position:fixed;
+  left:0; right:0; bottom:0;
+  z-index:75;
+  align-items:center;
+  gap:.85rem;
+  padding:.7rem var(--pad) calc(.7rem + env(safe-area-inset-bottom));
+  background:rgba(10,10,13,.94);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--line-2);
+}
+.mobile-bar .info{ flex:none; line-height:1.2; }
+.mobile-bar .info b{
+  display:block;
+  font-family:'Archivo Black',sans-serif; font-weight:400;
+  font-size:1.15rem; color:var(--gold);
+}
+.mobile-bar .info span{
+  display:block; font-size:.64rem; color:var(--muted-2);
+  text-transform:uppercase; letter-spacing:.08em;
+}
+.mobile-bar .btn{ flex:1; padding-inline:1rem; }
+
+/* ============================================================
+   RESPONSIVO
+============================================================ */
+@media (max-width:1024px){
+  .price-grid{ grid-template-columns:repeat(3,1fr); gap:.9rem; }
+  .svc-items{ grid-template-columns:repeat(2,1fr); }
+  .feat-grid{ grid-template-columns:repeat(2,1fr); }
+  .includes{ grid-template-columns:repeat(2,1fr); }
+  .foot-grid{ grid-template-columns:1fr 1fr; gap:2.2rem; }
+}
+
+@media (max-width:900px){
+  .nav-links{ display:none; }
+  .burger{ display:flex; }
+  .nav-right .btn-header{ display:none; }
+
+  .hero-grid{ grid-template-columns:1fr; gap:2.2rem; text-align:center; }
+  .hero-art{ order:-1; padding:.5rem; }
+  .hero .lead{ margin-inline:auto; }
+  .hero .eyebrow{ margin-inline:auto; }
+  .hero-cta{ justify-content:center; }
+  .hero-note{ justify-content:center; }
+  .hero-stats{ justify-content:center; text-align:center; }
+
+  .fidelity-grid{ grid-template-columns:1fr; }
+  .plans{ grid-template-columns:1fr; gap:1.5rem; }
+  .price-grid{ grid-template-columns:1fr; }
+  .loc-grid{ grid-template-columns:1fr; }
+  .sec-head{ max-width:none; }
+}
+
+@media (max-width:760px){
+  :root{ --sect:clamp(2.75rem,9vw,3.75rem); }
+  html{ scroll-padding-top:74px; }
+
+  body{ padding-bottom:78px; }   /* espaço para a barra fixa inferior */
+  .mobile-bar{ display:flex; }
+  .wa-float{ display:none; }      /* evita botão duplicado no celular */
+
+  .nav{ min-height:60px; }
+  .brand img{ width:38px; height:38px; }
+  .brand-name b{ font-size:.94rem; }
+
+  /* ---- HERO compacto: marca + título + CTA na primeira tela ---- */
+  .hero{ padding-block:1.5rem 2.5rem; }
+  .hero-grid{ gap:1.4rem; }
+  .hero-art{ padding:0; }
+  .hero-disc{ width:min(148px,38vw); }
+  .hero-disc::after{ inset:-10px; border-width:1.5px; }
+  .chip{ display:none; }          /* evita corte nas bordas do celular */
+
+  .hero .eyebrow{ font-size:.6rem; letter-spacing:.1em; padding:.4rem .75rem; }
+  .hero h1{ font-size:clamp(1.7rem,7.4vw,2.15rem); margin-top:.9rem; }
+  .hero .lead{ margin-top:.85rem; font-size:.94rem; }
+  .hero-cta{ margin-top:1.4rem; gap:.7rem; }
+  .hero-note{ margin-top:.9rem; font-size:.76rem; }
+  .hero-stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:.75rem;
+    margin-top:1.6rem;
+    padding-top:1.3rem;
+    text-align:center;
+  }
+  .hero-stats b{ font-size:1.15rem; }
+  .hero-stats span{ font-size:.62rem; letter-spacing:.04em; }
+
+  .btn{ width:100%; }
+  .hero-cta{ flex-direction:column; align-items:stretch; }
+  .loc-actions{ flex-direction:column; }
+
+  .sec-head h2{ font-size:clamp(1.55rem,6.4vw,2rem); }
+  .sec-head .sub{ font-size:.93rem; margin-top:.75rem; }
+
+  /* ---- Cards de preço em linha (bem mais baixos no celular) ---- */
+  .price-grid{ gap:.85rem; margin-top:2rem; }
+  .price-card{
+    display:grid;
+    grid-template-columns:auto minmax(0,1fr) auto;
+    grid-template-areas:
+      "icon title value"
+      "icon desc  unit"
+      "cta  cta   cta";
+    column-gap:.9rem;
+    row-gap:.2rem;
+    align-items:start;
+    padding:1.35rem 1.25rem 1.25rem;
+  }
+  .price-card:hover{ transform:none; }
+  .price-icon{ grid-area:icon; width:40px; height:40px; border-radius:11px; margin:0; }
+  .price-icon svg{ width:20px; height:20px; }
+  .price-card h3{ grid-area:title; font-size:1.05rem; align-self:center; }
+  .price-card .desc{ grid-area:desc; min-height:0; font-size:.83rem; margin-top:.3rem; }
+  .price-value{ grid-area:value; margin:0; justify-content:flex-end; align-self:center; }
+  .price-value .num{ font-size:1.85rem; }
+  .price-value .num.sm{ font-size:1.02rem; }
+  .price-value .cur{ font-size:.78rem; }
+  .price-card .unit{
+    grid-area:unit; text-align:right; font-size:.6rem;
+    margin-top:.3rem; white-space:nowrap; letter-spacing:.05em;
+  }
+  .price-card .btn{ grid-area:cta; margin-top:1.15rem; }
+  .price-flag{ left:1.25rem; }
+
+  /* ---- Serviços detalhados: ícone ao lado do título ---- */
+  .feat-grid{ grid-template-columns:1fr; gap:.8rem; margin-top:2rem; }
+  .feat{
+    display:grid;
+    grid-template-columns:auto 1fr;
+    grid-template-areas:
+      "ic title"
+      "ic desc";
+    column-gap:.95rem;
+    align-items:start;
+    padding:1.3rem 1.25rem;
+  }
+  .feat:hover{ transform:none; }
+  .feat .ic{ grid-area:ic; width:44px; height:44px; border-radius:12px; margin:0; }
+  .feat .ic svg{ width:22px; height:22px; }
+  .feat h3{ grid-area:title; font-size:1rem; align-self:center; min-height:44px; display:flex; align-items:center; }
+  .feat p{ grid-area:desc; margin-top:.15rem; font-size:.85rem; }
+
+  .includes{ grid-template-columns:1fr; gap:.6rem; margin-top:1.8rem; }
+  .include{ padding:.95rem 1.05rem; }
+  .svc-items{ grid-template-columns:1fr; gap:.55rem; }
+  .svc-list{ padding:1.25rem; margin-top:2rem; }
+  .svc-item{ padding:.75rem .9rem; }
+
+  .plans{ margin-top:2.2rem; gap:1.3rem; }
+  .plan{ padding:1.7rem 1.35rem 1.4rem; }
+  .plan:hover{ transform:none; }
+  .plan-feats{ margin:1.25rem 0 1.5rem; padding-top:1.2rem; }
+  .loc{ padding:1.5rem 1.35rem; }
+  .loc-grid{ margin-top:2rem; gap:.85rem; }
+
+  .stamps{ gap:.45rem; }
+  .stamp{ font-size:.72rem; }
+  .stamp.free{ font-size:.5rem; }
+
+  .hours{ padding:1.25rem 1.35rem; }
+  .hours .btn{ width:100%; }
+
+  .faq{ margin-top:2rem; }
+  .faq summary{ padding:1rem 1.15rem; font-size:.92rem; }
+  .faq .ans{ padding:0 1.15rem 1.15rem; font-size:.87rem; }
+
+  .cta-band{ flex-direction:column; align-items:stretch; text-align:left; }
+  .cta-band h2{ max-width:none; }
+
+  .foot-grid{ grid-template-columns:1fr; gap:2rem; }
+  .foot-bottom{ flex-direction:column; text-align:center; gap:.5rem; }
+}
+
+@media (max-width:400px){
+  .mobile-bar .info b{ font-size:1rem; }
+  .mobile-bar{ gap:.65rem; }
+  .hero-stats{ gap:.5rem; }
+  .hero-stats b{ font-size:1.08rem; }
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+    scroll-behavior:auto !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="shell nav">
+    <a href="#topo" class="brand" aria-label="Top Wash Lava Jato — início">
+      <img src="{{LOGO}}" alt="" width="42" height="42" />
+      <span class="brand-name"><b>TOP WASH</b><span>Lava Jato</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#fidelidade">Fidelidade</a>
+      <a href="#clube">Clube do Carro Limpo</a>
+      <a href="#unidades">Unidades</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+
+    <div class="nav-right">
+      <a class="btn btn-wa btn-sm btn-header" href="{{WA_HEADER}}" target="_blank" rel="noopener">
+        {{ICON_WA}}
+        <span>Falar no WhatsApp</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ DRAWER MOBILE ============ -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="drawer-top">
+    <span class="brand">
+      <img src="{{LOGO}}" alt="" width="42" height="42" />
+      <span class="brand-name"><b>TOP WASH</b><span>Lava Jato</span></span>
+    </span>
+    <button class="drawer-close" id="drawerClose" aria-label="Fechar menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <nav class="drawer-links" aria-label="Navegação">
+    <a href="#servicos">Serviços e preços <span class="i">→</span></a>
+    <a href="#fidelidade">Plano Fidelidade <span class="i">→</span></a>
+    <a href="#clube">Clube do Carro Limpo <span class="i">→</span></a>
+    <a href="#lavajato">O que fazemos <span class="i">→</span></a>
+    <a href="#unidades">Nossas unidades <span class="i">→</span></a>
+    <a href="#duvidas">Dúvidas frequentes <span class="i">→</span></a>
+  </nav>
+
+  <div class="drawer-cta">
+    <a class="btn btn-green btn-block" href="{{WA_HEADER}}" target="_blank" rel="noopener">
+      {{ICON_WA}}
+      <span>Chamar no WhatsApp</span>
+    </a>
+    <p class="drawer-meta">
+      Segunda a sábado · 7h às 17h<br />
+      Loja 01 — Rua Idelfonso Albano, 2185<br />
+      Loja 02 — Rua Maestro Lisboa, 800
+    </p>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<main id="topo">
+<section class="hero">
+  <div class="shell hero-grid">
+    <div>
+      <span class="eyebrow">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 6.9L22 10l-5.5 4.8L18.2 22 12 18.1 5.8 22l1.7-7.2L2 10l7.4-1.1z"/></svg>
+        Qualidade que você vê, brilho que você sente
+      </span>
+
+      <h1 class="display">Lavagem e <span class="gold">estética automotiva</span> em Fortaleza</h1>
+
+      <p class="lead">Seu carro merece esse cuidado. Lavagem completa, cera de carnaúba, polimento e higienização com produtos de alta qualidade — em duas unidades na cidade.</p>
+
+      <div class="hero-cta">
+        <a class="btn btn-wa" href="{{WA_HERO}}" target="_blank" rel="noopener">
+          {{ICON_WA}}
+          <span>Chamar no WhatsApp</span>
+        </a>
+        <a class="btn btn-ghost" href="#servicos">Ver serviços e preços</a>
+      </div>
+
+      <p class="hero-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>
+        Atendimento direto no WhatsApp
+      </p>
+
+      <div class="hero-stats">
+        <div><b>2</b><span>Unidades</span></div>
+        <div><b>R$ 35</b><span>A partir de</span></div>
+        <div><b>7h–17h</b><span>Seg. a Sáb.</span></div>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="hero-disc">
+        <img src="{{LOGO}}" alt="Logotipo Top Wash Lava Jato" width="260" height="260" />
+      </div>
+      <span class="chip chip-a">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>
+        Cera importada
+      </span>
+      <span class="chip chip-b">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>
+        Serviço rápido
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <i>★ Lavagem completa</i><i>★ Aspiração</i><i>★ Cera de carnaúba</i><i>★ Polimento cristalizado</i><i>★ Higienização interna</i><i>★ Restauração de faróis</i><i>★ Estética automotiva</i>
+    <i>★ Lavagem completa</i><i>★ Aspiração</i><i>★ Cera de carnaúba</i><i>★ Polimento cristalizado</i><i>★ Higienização interna</i><i>★ Restauração de faróis</i><i>★ Estética automotiva</i>
+  </div>
+</div>
+
+<!-- ============ SERVIÇOS E PREÇOS ============ -->
+<section class="section" id="servicos">
+  <div class="shell">
+    <div class="sec-head">
+      <span class="eyebrow">Serviços e preços</span>
+      <h2 class="display">Tudo o que o seu carro precisa, num só lugar</h2>
+      <p class="sub">Da lavagem do dia a dia até a estética completa. Escolha o serviço, chame no WhatsApp e a gente já te passa tudo direitinho.</p>
+    </div>
+
+    <div class="price-grid">
+      <div class="price-card">
+        <span class="price-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3.5 15.4v-2.2l1.6-3.9A2.2 2.2 0 0 1 7.2 7.9h6.3a2.2 2.2 0 0 1 2 1.3l1.7 3.9v2.3"/><path d="M3.5 15.4h14.7"/><circle cx="6.9" cy="16.4" r="1.4"/><circle cx="14.6" cy="16.4" r="1.4"/><path d="M19.1 3.6l.72 1.94 1.94.72-1.94.72-.72 1.94-.72-1.94-1.94-.72 1.94-.72z"/></svg>
+        </span>
+        <h3>Lavar e Aspirar</h3>
+        <p class="desc">Lavagem completa do veículo com aspiração interna.</p>
+        <div class="price-value"><span class="cur">R$</span><span class="num">35</span></div>
+        <span class="unit">por lavagem</span>
+        <a class="btn btn-ghost btn-block" href="{{WA_LAVAR}}" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+      </div>
+
+      <div class="price-card hot">
+        <span class="price-flag">Mais pedido</span>
+        <span class="price-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3.2c3 3.1 5 6.1 5 9a5 5 0 0 1-10 0c0-2.9 2-5.9 5-9z"/></svg>
+        </span>
+        <h3>Lava + Cera</h3>
+        <p class="desc">Lavagem completa com aplicação de cera de carnaúba.</p>
+        <div class="price-value"><span class="cur">R$</span><span class="num">45</span></div>
+        <span class="unit">por lavagem</span>
+        <a class="btn btn-wa btn-block" href="{{WA_CERA}}" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+      </div>
+
+      <div class="price-card">
+        <span class="price-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 16.5v-3.2l1.9-4.6A2.4 2.4 0 0 1 7.1 7h9.8a2.4 2.4 0 0 1 2.2 1.7L21 13.3v3.2"/><path d="M3 16.5h18"/><circle cx="7.2" cy="17.4" r="1.6"/><circle cx="16.8" cy="17.4" r="1.6"/></svg>
+        </span>
+        <h3>Carro Grande</h3>
+        <p class="desc">SUVs, picapes e utilitários com valores especiais.</p>
+        <div class="price-value"><span class="num sm">Consulte</span></div>
+        <span class="unit">sob consulta</span>
+        <a class="btn btn-ghost btn-block" href="{{WA_GRANDE}}" target="_blank" rel="noopener">Consultar no WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="svc-list">
+      <h3>Também fazemos</h3>
+      <div class="svc-items">
+        <span class="svc-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Lavagem completa</span>
+        <span class="svc-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Aspiração</span>
+        <span class="svc-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Cera de carnaúba</span>
+        <span class="svc-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Polimento</span>
+        <span class="svc-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Higienização</span>
+        <span class="svc-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Restauração de faróis</span>
+        <span class="svc-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Estética automotiva</span>
+        <span class="svc-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Higienização de estofados</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FIDELIDADE ============ -->
+<section class="section fidelity" id="fidelidade">
+  <div class="shell fidelity-grid">
+    <div>
+      <span class="eyebrow">Plano Fidelidade Top Wash</span>
+      <h2 class="display" style="font-size:clamp(1.7rem,5vw,2.5rem); margin-top:1rem;">Quanto mais você lava, <span class="gold">mais vantagens você ganha</span></h2>
+      <p class="sub" style="margin-top:1rem;">A cada 9 lavagens realizadas, a <strong style="color:var(--gold)">10ª é totalmente grátis</strong>. Peça o seu cartão fidelidade na próxima visita e comece a carimbar hoje mesmo.</p>
+      <div style="margin-top:1.9rem; max-width:340px;">
+        <a class="btn btn-wa btn-block" href="{{WA_FIDELIDADE}}" target="_blank" rel="noopener">
+          {{ICON_WA}}
+          <span>Quero meu cartão fidelidade</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="stamp-card">
+      <div class="stamp-head">
+        <span class="stamp-brand">
+          <img src="{{LOGO}}" alt="" width="30" height="30" />
+          <b>Plano Fidelidade</b>
+        </span>
+        <span class="stamp-tag">10ª grátis</span>
+      </div>
+      <div class="stamps">
+        <span class="stamp">1</span><span class="stamp">2</span><span class="stamp">3</span><span class="stamp">4</span><span class="stamp">5</span>
+        <span class="stamp">6</span><span class="stamp">7</span><span class="stamp">8</span><span class="stamp">9</span>
+        <span class="stamp free">10ª<br />grátis</span>
+      </div>
+      <p class="stamp-foot">Um carimbo por lavagem. Simples assim.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLUBE DO CARRO LIMPO ============ -->
+<section class="section" id="clube">
+  <div class="shell">
+    <div class="sec-head center">
+      <span class="eyebrow">Clube do Carro Limpo</span>
+      <h2 class="display">Assinatura que vale a pena</h2>
+      <p class="sub">Seu carro sempre limpo, você sempre tranquilo. Escolha o plano ideal e deixe a Top Wash cuidar do resto todo mês.</p>
+    </div>
+
+    <div class="plans">
+      <div class="plan">
+        <div class="plan-head">
+          <span class="medal m-bronze">3</span>
+          <div>
+            <span class="kicker">Plano</span>
+            <h3>Básico</h3>
+          </div>
+        </div>
+        <div class="plan-price"><span class="cur">R$</span><span class="num">99</span><span class="per">/mês</span></div>
+        <p class="plan-desc">Ideal para quem quer economizar e manter o carro sempre limpo.</p>
+        <ul class="plan-feats">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>4 lavagens por mês</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Aspiração inclusa</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Produtos de alta qualidade</li>
+        </ul>
+        <a class="btn btn-ghost btn-block" href="{{WA_BASICO}}" target="_blank" rel="noopener">Assinar pelo WhatsApp</a>
+      </div>
+
+      <div class="plan hot">
+        <span class="plan-flag">Mais escolhido</span>
+        <div class="plan-head">
+          <span class="medal m-silver">2</span>
+          <div>
+            <span class="kicker">Plano</span>
+            <h3>Premium</h3>
+          </div>
+        </div>
+        <div class="plan-price"><span class="cur">R$</span><span class="num">139</span><span class="per">/mês</span></div>
+        <p class="plan-desc">Máximo nível de cuidado e brilho para o seu carro.</p>
+        <ul class="plan-feats">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>4 lavagens completas por mês</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Aplicação de cera de carnaúba</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Produtos de alta qualidade</li>
+        </ul>
+        <a class="btn btn-wa btn-block" href="{{WA_PREMIUM}}" target="_blank" rel="noopener">Assinar pelo WhatsApp</a>
+      </div>
+
+      <div class="plan">
+        <div class="plan-head">
+          <span class="medal m-gold">1</span>
+          <div>
+            <span class="kicker">Plano</span>
+            <h3>VIP</h3>
+          </div>
+        </div>
+        <div class="plan-price"><span class="cur">R$</span><span class="num">179</span><span class="per">/mês</span></div>
+        <p class="plan-desc">Conforto e exclusividade: seu carro sempre impecável.</p>
+        <ul class="plan-feats">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>4 lavagens completas por mês</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Polimento com cera importada</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>Preferencial na lavagem</li>
+        </ul>
+        <a class="btn btn-ghost btn-block" href="{{WA_VIP}}" target="_blank" rel="noopener">Assinar pelo WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="includes">
+      <div class="include">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3.5 15.4v-2.2l1.6-3.9A2.2 2.2 0 0 1 7.2 7.9h6.3a2.2 2.2 0 0 1 2 1.3l1.7 3.9v2.3"/><path d="M3.5 15.4h14.7"/><circle cx="6.9" cy="16.4" r="1.4"/><circle cx="14.6" cy="16.4" r="1.4"/><path d="M19.1 3.6l.72 1.94 1.94.72-1.94.72-.72 1.94-.72-1.94-1.94-.72 1.94-.72z"/></svg></span>
+        <span>Lavagem completa</span>
+      </div>
+      <div class="include">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 6.9L22 10l-5.5 4.8L18.2 22 12 18.1 5.8 22l1.7-7.2L2 10l7.4-1.1z"/></svg></span>
+        <span>Produtos de alta qualidade</span>
+      </div>
+      <div class="include">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg></span>
+        <span>Serviço rápido e profissional</span>
+      </div>
+      <div class="include">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3l7.5 3v6c0 4.6-3.2 7.9-7.5 9-4.3-1.1-7.5-4.4-7.5-9V6z"/><path d="M9.2 12.2l2 2 3.6-3.8"/></svg></span>
+        <span>Carro sempre protegido</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ O QUE FAZEMOS ============ -->
+<section class="section detail" id="lavajato">
+  <div class="shell">
+    <div class="sec-head center">
+      <span class="eyebrow">O que fazemos</span>
+      <h2 class="display">Cada serviço, com o cuidado que o seu carro merece</h2>
+      <p class="sub">Conheça de perto o que entregamos em cada etapa da lavagem e da estética automotiva.</p>
+    </div>
+
+    <div class="feat-grid">
+      <article class="feat">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3.2c3 3.1 5 6.1 5 9a5 5 0 0 1-10 0c0-2.9 2-5.9 5-9z"/></svg></span>
+        <h3>Cera de carnaúba</h3>
+        <p>Aplicação de cera de carnaúba nacional e importada: proteção para a pintura e auto brilho para realçar a cor.</p>
+      </article>
+
+      <article class="feat">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="2.6"/><path d="M3.9 10.9h5.1M15.1 10.9h5.1M12 14.6v5.8"/></svg></span>
+        <h3>Higienização interna total</h3>
+        <p>Limpeza interna completa, com atenção especial ao painel, volante e pedais.</p>
+      </article>
+
+      <article class="feat">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6.4 20.1v-3.2h11.2v3.2"/><path d="M8 16.9V8.6A2.6 2.6 0 0 1 10.6 6h2.8A2.6 2.6 0 0 1 16 8.6v8.3"/></svg></span>
+        <h3>Higienização de estofados</h3>
+        <p>Lavagem a seco, com ou sem retirada dos estofados, aspiração e impermeabilização.</p>
+      </article>
+
+      <article class="feat">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3.5 15.4v-2.2l1.6-3.9A2.2 2.2 0 0 1 7.2 7.9h6.3a2.2 2.2 0 0 1 2 1.3l1.7 3.9v2.3"/><path d="M3.5 15.4h14.7"/><circle cx="6.9" cy="16.4" r="1.4"/><circle cx="14.6" cy="16.4" r="1.4"/><path d="M19.1 3.6l.72 1.94 1.94.72-1.94.72-.72 1.94-.72-1.94-1.94-.72 1.94-.72z"/></svg></span>
+        <h3>Lavagem completa</h3>
+        <p>Lavagem completa com aspiração interna e aplicação de cera de carnaúba.</p>
+      </article>
+
+      <article class="feat">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3.6 12a5.9 5.9 0 0 1 5.9-5.9h1.2a5.9 5.9 0 0 1 0 11.8H9.5A5.9 5.9 0 0 1 3.6 12z"/><path d="M17.4 9.2h3M17.4 12h3.6M17.4 14.8h3"/></svg></span>
+        <h3>Polimento de faróis</h3>
+        <p>Restauração e vitrificação dos faróis, deixando-os novos novamente.</p>
+      </article>
+
+      <article class="feat">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8.2"/><circle cx="12" cy="12" r="3.2"/><path d="M12 3.8v2.6M12 17.6v2.6M3.8 12h2.6M17.6 12h2.6"/></svg></span>
+        <h3>Polimento cristalizado</h3>
+        <p>Polimento com cera importada, realçando cor e brilho da pintura e removendo micro-riscos.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ UNIDADES ============ -->
+<section class="section" id="unidades">
+  <div class="shell">
+    <div class="sec-head">
+      <span class="eyebrow">Onde estamos</span>
+      <h2 class="display">Duas unidades para atender você</h2>
+      <p class="sub">Passe em uma das lojas ou mande uma mensagem antes de sair de casa — a gente te responde no WhatsApp.</p>
+    </div>
+
+    <div class="loc-grid">
+      <div class="loc">
+        <div class="loc-head">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.4 7-11.2A7 7 0 1 0 5 9.8C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.6"/></svg></span>
+          <div>
+            <span class="tag">Unidade</span>
+            <h3>Loja 01</h3>
+          </div>
+        </div>
+        <p class="addr">Rua Idelfonso Albano, 2185</p>
+        <p class="ref">Em frente à academia Top Up</p>
+        <div class="loc-actions">
+          <a class="btn btn-wa" href="{{WA_LOJA1}}" target="_blank" rel="noopener">
+            {{ICON_WA}}
+            <span>Falar com a Loja 01</span>
+          </a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Idelfonso+Albano+2185+Fortaleza+CE" target="_blank" rel="noopener">Ver no mapa</a>
+        </div>
+      </div>
+
+      <div class="loc">
+        <div class="loc-head">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.4 7-11.2A7 7 0 1 0 5 9.8C5 14.6 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.6"/></svg></span>
+          <div>
+            <span class="tag">Unidade</span>
+            <h3>Loja 02</h3>
+          </div>
+        </div>
+        <p class="addr">Rua Maestro Lisboa, 800</p>
+        <p class="ref">Fortaleza — CE</p>
+        <div class="loc-actions">
+          <a class="btn btn-wa" href="{{WA_LOJA2}}" target="_blank" rel="noopener">
+            {{ICON_WA}}
+            <span>Falar com a Loja 02</span>
+          </a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Maestro+Lisboa+800+Fortaleza+CE" target="_blank" rel="noopener">Ver no mapa</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hours">
+      <div class="hours-l">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg></span>
+        <div>
+          <b>Horário de atendimento</b>
+          <span>Segunda a sábado · 7h às 17h</span>
+        </div>
+      </div>
+      <a class="btn btn-green" href="{{WA_HORARIO}}" target="_blank" rel="noopener">
+        {{ICON_WA}}
+        <span>Tirar dúvida no WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DÚVIDAS ============ -->
+<section class="section detail" id="duvidas">
+  <div class="shell">
+    <div class="sec-head">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2 class="display">Perguntas que a gente mais recebe</h2>
+      <p class="sub">Se a sua dúvida não estiver aqui, é só chamar no WhatsApp que a gente responde.</p>
+    </div>
+
+    <div class="faq">
+      <details>
+        <summary>Precisa marcar horário antes?<span class="pm">+</span></summary>
+        <p class="ans">Não trabalhamos com agendamento. É só chegar em uma das lojas dentro do horário de atendimento (segunda a sábado, das 7h às 17h) e a gente cuida do seu carro por ordem de chegada. Se quiser saber como está o movimento antes de sair de casa, manda uma mensagem no WhatsApp.</p>
+      </details>
+
+      <details>
+        <summary>Quanto tempo demora a lavagem?<span class="pm">+</span></summary>
+        <p class="ans">Depende do serviço escolhido e do movimento no momento. A lavagem com aspiração é a mais rápida; serviços de estética, como polimento e higienização de estofados, levam mais tempo. Chama no WhatsApp que passamos uma previsão para o seu caso.</p>
+      </details>
+
+      <details>
+        <summary>O valor é o mesmo para qualquer carro?<span class="pm">+</span></summary>
+        <p class="ans">Os valores de R$ 35 e R$ 45 valem para carros de porte padrão. SUVs, picapes e utilitários têm valores especiais — é só consultar pelo WhatsApp informando o modelo do seu veículo.</p>
+      </details>
+
+      <details>
+        <summary>Como funciona o Clube do Carro Limpo?<span class="pm">+</span></summary>
+        <p class="ans">É uma assinatura mensal com 4 lavagens por mês. No Básico você tem lavagem com aspiração; no Premium entra a cera de carnaúba; e no VIP você ganha polimento com cera importada e preferência na lavagem. Chama no WhatsApp para assinar.</p>
+      </details>
+
+      <details>
+        <summary>O cartão fidelidade funciona junto com o clube?<span class="pm">+</span></summary>
+        <p class="ans">O cartão fidelidade é para quem lava avulso: a cada 9 lavagens, a 10ª é grátis. Manda uma mensagem no WhatsApp que a gente te explica qual das duas opções compensa mais para a sua rotina.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="section" style="padding-top:clamp(2.5rem,6vw,4rem);">
+  <div class="shell">
+    <div class="cta-band">
+      <div>
+        <h2 class="display">Top Wash — seu carro sempre novo</h2>
+        <p>Manda uma mensagem no WhatsApp e fale direto com a gente. Sem formulário, sem espera.</p>
+      </div>
+      <a class="btn btn-green" href="{{WA_FINAL}}" target="_blank" rel="noopener">
+        {{ICON_WA}}
+        <span>Chamar no WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <img src="{{LOGO}}" alt="" width="46" height="46" />
+          <b>TOP WASH</b>
+        </div>
+        <p class="foot-desc">Lavagem e estética automotiva em Fortaleza. Qualidade que você vê, brilho que você sente.</p>
+        <div class="socials">
+          <a href="{{WA_FOOTER}}" target="_blank" rel="noopener" aria-label="WhatsApp da Top Wash">{{ICON_WA}}</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram da Top Wash">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="foot-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#servicos">Serviços e preços</a></li>
+          <li><a href="#fidelidade">Plano Fidelidade</a></li>
+          <li><a href="#clube">Clube do Carro Limpo</a></li>
+          <li><a href="#lavajato">O que fazemos</a></li>
+          <li><a href="#duvidas">Dúvidas frequentes</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>Unidades e horário</h4>
+        <ul>
+          <li>Loja 01 — Rua Idelfonso Albano, 2185<br /><span style="color:var(--muted-2)">Em frente à academia Top Up</span></li>
+          <li>Loja 02 — Rua Maestro Lisboa, 800</li>
+          <li>Segunda a sábado · 7h às 17h</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© <span id="ano"></span> Top Wash Lava Jato. Todos os direitos reservados.</span>
+      <span>Seu carro merece esse cuidado.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ WHATSAPP FLUTUANTE (desktop) ============ -->
+<a class="wa-float" href="{{WA_FLOAT}}" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">{{ICON_WA}}</a>
+
+<!-- ============ BARRA FIXA (mobile) ============ -->
+<div class="mobile-bar">
+  <div class="info">
+    <b>R$ 35</b>
+    <span>a partir de</span>
+  </div>
+  <a class="btn btn-green" href="{{WA_BAR}}" target="_blank" rel="noopener">
+    {{ICON_WA}}
+    <span>Chamar no WhatsApp</span>
+  </a>
+</div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var drawer = document.getElementById('drawer');
+  var closeBtn = document.getElementById('drawerClose');
+
+  function openDrawer(){
+    drawer.classList.add('open');
+    burger.setAttribute('aria-expanded','true');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeDrawer(){
+    drawer.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+    document.body.style.overflow = '';
+  }
+
+  burger.addEventListener('click', openDrawer);
+  closeBtn.addEventListener('click', closeDrawer);
+
+  drawer.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', closeDrawer);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && drawer.classList.contains('open')) closeDrawer();
+  });
+
+  // Fecha o menu se a tela voltar para desktop
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 900 && drawer.classList.contains('open')) closeDrawer();
+  });
+
+  document.getElementById('ano').textContent = new Date().getFullYear();
+})();
+</script>
+
+</body>
+</html>
