@@ -465,10 +465,11 @@ footer ul a:hover{color:var(--red-hot)}
 @media(max-width:640px){.wa-float{width:54px;height:54px;right:14px;bottom:14px}.wa-float svg{width:28px;height:28px}}
 
 /* ============ REVEAL ============ */
-.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.3,1)}
-.rv.in{opacity:1;transform:none}
+.rv{transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.3,1)}
+.js .rv{opacity:0;transform:translateY(26px)}
+.js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
-  .rv{opacity:1;transform:none;transition:none}
+  .js .rv,.js .rv.in{opacity:1;transform:none;transition:none}
   .speedlines,.wa-float::after{display:none}
   html{scroll-behavior:auto}
 }
@@ -912,16 +913,19 @@ footer ul a:hover{color:var(--red-hot)}
 </a>
 
 <script>
+document.documentElement.classList.add("js");
+
 /* =====================================================================
    CONFIGURAÇÃO DA LOJA
    Altere apenas os valores abaixo para publicar o site.
    ===================================================================== */
 const CONFIG = {
   // Número do WhatsApp com código do país e DDD, apenas números.
-  whatsapp: "5585999999999",
-  instagram: "https://instagram.com/caduautorepasse",
-  facebook: "https://facebook.com/caduautorepasse",
-  endereco: "Informe aqui o endereço da loja",
+  whatsapp: "5561983150771",
+  // Deixe em branco o que ainda não tiver. Campo vazio some do site.
+  instagram: "",
+  facebook: "",
+  endereco: "",
   horario: "Segunda a sexta, 8h às 18h. Sábado, 8h às 13h.",
   // Taxa mensal usada apenas na simulação ilustrativa.
   taxaMensal: 0.0179
@@ -975,11 +979,15 @@ function bindWa(scope = document) {
 }
 bindWa();
 $$("[data-social]").forEach(a => {
-  a.href = a.dataset.social === "instagram" ? CONFIG.instagram : CONFIG.facebook;
-  a.target = "_blank"; a.rel = "noopener";
+  const url = a.dataset.social === "instagram" ? CONFIG.instagram : CONFIG.facebook;
+  if (!url) { a.remove(); return; }
+  a.href = url; a.target = "_blank"; a.rel = "noopener";
 });
-$("#footEndereco").textContent = CONFIG.endereco;
-$("#footHorario").textContent  = CONFIG.horario;
+// campos ainda não preenchidos simplesmente não aparecem
+[["#footEndereco", CONFIG.endereco], ["#footHorario", CONFIG.horario]].forEach(([sel, val]) => {
+  const el = $(sel);
+  if (val) el.textContent = val; else el.remove();
+});
 $("#ano").textContent = new Date().getFullYear();
 
 /* ================= HEADER SÓLIDO NO SCROLL ================= */

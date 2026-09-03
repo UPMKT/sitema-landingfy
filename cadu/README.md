@@ -25,15 +25,15 @@ Abra o `index.html`, vá até o bloco `const CONFIG` no final do arquivo e troqu
 
 | Campo | O que colocar |
 | --- | --- |
-| `whatsapp` | Número real com código do país e DDD, só números. Exemplo: `5585988887777` |
-| `instagram` | URL completa do perfil |
-| `facebook` | URL completa da página |
-| `endereco` | Endereço completo da loja |
-| `horario` | Horário de atendimento |
+| `whatsapp` | Número com código do país e DDD, só números. Já preenchido: `5561983150771` |
+| `instagram` | URL completa do perfil. Em branco esconde o ícone |
+| `facebook` | URL completa da página. Em branco esconde o ícone |
+| `endereco` | Endereço completo da loja. Em branco esconde a linha |
+| `horario` | Horário de atendimento. Em branco esconde a linha |
 | `taxaMensal` | Taxa mensal usada apenas na simulação ilustrativa (hoje `0.0179`) |
 
-Enquanto o número de WhatsApp não for trocado, todos os botões apontam para um número de exemplo
-e não vão chegar em ninguém.
+Campo deixado em branco simplesmente não aparece no site, então nada de texto de exemplo
+vazando para o ar. Faltam ainda Instagram, Facebook e endereço.
 
 ## Como trocar os carros do estoque
 
